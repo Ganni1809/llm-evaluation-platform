@@ -1,0 +1,32 @@
+{
+  "cases": [
+    {
+      "id": "q1",
+      "reference": "90 days",
+      "answer": "90 days",
+      "expected_citations": [
+        "p1"
+      ],
+      "citations": [
+        "p1"
+      ],
+      "latency_ms": 120,
+      "input_tokens": 100,
+      "output_tokens": 20
+    },
+    {
+      "id": "q2",
+      "reference": "manual approval",
+      "answer": "approval",
+      "expected_citations": [
+        "p2"
+      ],
+      "citations": [
+        "p3"
+      ],
+      "latency_ms": 230,
+      "input_tokens": 80,
+      "output_tokens": 10
+    }
+  ]
+}
